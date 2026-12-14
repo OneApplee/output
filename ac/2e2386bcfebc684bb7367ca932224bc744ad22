@@ -1,0 +1,19 @@
+last/last.json
+  s_11a60b55af6d51::t_7df7c5b26689dc 204,228,236,244,252,260,268,284,300,324,348,356,388,396,404,412,420,484,500,508,532,540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "ac2e2386bcfebc684bb7367ca932224bc744ad22",
+  "prompts": {},
+  "sessions": {
+    "s_11a60b55af6d51": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_11a60b55af6d51",
+        "model": "unknown"
+      },
+      "human_author": "chentaotao <chentaotao@didiglobal.com>"
+    }
+  }
+}
