@@ -1,0 +1,19 @@
+last/last.md
+  s_effee36517189e::t_bd7bb8d809b713 10-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "031805e427439c1374a33112ce11a65255edc20a",
+  "prompts": {},
+  "sessions": {
+    "s_effee36517189e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a25a5861-a019-4933-b683-d210da38ae02",
+        "model": "unknown"
+      },
+      "human_author": "chentaotao <chentaotao@didiglobal.com>"
+    }
+  }
+}
