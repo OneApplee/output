@@ -1,0 +1,19 @@
+last/last.md
+  s_53743948581874::t_8b393c202481c2 8-24,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "3895f092265bbdf597a362612f10483908ea678a",
+  "prompts": {},
+  "sessions": {
+    "s_53743948581874": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39e96b75-d5b6-4b86-a64b-6ea6b5d0fd62",
+        "model": "unknown"
+      },
+      "human_author": "chentaotao <chentaotao@didiglobal.com>"
+    }
+  }
+}
